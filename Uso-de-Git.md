@@ -1,14 +1,15 @@
 # Conociendo uso de Git 
+![Loja rica ](https://raw.githubusercontent.com/wall-hub/programacion-1920/master/Loja.jpg)
 
 ## Listado de comandos principales 
 
 **Comandos:** 
 
-1. * git config --global user.name ""
-1. *  git config --global user.email
-1. *  git clone [dirección del repositorio]  
-1. *  git add. -> añadir 
-1. *  git commit -a -m"mensaje" -> mensaje   
-1. *  git plush -> usuario y contraseña 
-1. *  git status -> archivos
-1. *  git pull [actualizar cambios que está en el servidor]                                                                                                                                                                                                                              
+* git config --global user.name ""
+*  git config --global user.email
+*  git clone [dirección del repositorio]  
+*  git add. -> añadir 
+*  git commit -a -m"mensaje" -> mensaje   
+*  git plush -> usuario y contraseña 
+*  git status -> archivos
+*  git pull [actualizar cambios que está en el servidor]                                                                                                                                                                                                                              
