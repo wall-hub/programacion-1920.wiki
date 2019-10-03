@@ -1,5 +1,5 @@
 # Conociendo uso de Git 
-![Loja rica ](https://raw.githubusercontent.com/wall-hub/programacion-1920/master/Loja.jpg)
+![Loja rica](https://raw.githubusercontent.com/wall-hub/programacion-1920/master/Loja.jpg)
 
 ## Listado de comandos principales 
 
@@ -12,4 +12,6 @@
 *  git commit -a -m"mensaje" -> mensaje   
 *  git plush -> usuario y contraseña 
 *  git status -> archivos
-*  git pull [actualizar cambios que está en el servidor]                                                                                                                                                                                                                              
+*  git pull [actualizar cambios que está en el servidor] 
+
+<img src="https://raw.githubusercontent.com/wall-hub/programacion-1920/master/Loja.jpg" width="300">                                                                                                                                                                                                                             
