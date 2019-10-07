@@ -20,6 +20,7 @@ Se basa en la definición de reglas lógicas para luego, a través de un motor d
 planteadas al sistema y así resolver los problemas.
 
 ## Programación Orientada a objetos 
+Basado en la idea de encapsular estado y operaciones en objetos.
 El paradigma orientado  objetos  (OO) se refiere a un estilo de programación. Un lenguaje de programación orientado a objetos (LOO) puede ser tanto imperativo como funcional o lógico la cual maneja la información mediante: clase, objeto, herencia.
 
 ### Bibliografia  
